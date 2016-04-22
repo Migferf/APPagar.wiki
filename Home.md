@@ -34,7 +34,7 @@ Un detalle más a fondo de las funcionalidades [aquí](https://github.com/Migfer
 
 No, ni tendrá publicidad, ni ahora ,ni nunca.
 
-***¿Se lanzará lara iOS o Windows Phone?***
+***¿Se lanzará para iOS o Windows Phone?***
 
 Lo dudo.
 
