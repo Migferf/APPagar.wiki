@@ -20,7 +20,7 @@ Actualmente APPagar se encuentra en fase de desarrollo, pero avanza con unas act
 - [x] Lista de deudores con sus deudas asociadas
 - [x] Completa integración con los contactos del teléfono
 - [ ] Estadísticas globales y de cada deudor
-- [ ] Información visual y divertida que complete y detalle a cada deudor]
+- [ ] Información visual y divertida que complete y detalle a cada deudor
 - [ ] Notificaciones a los deudores cuando se excedan
 - [ ] Internacionalización de la aplicación (Inglés y Español)
 - [ ] Posibles futuras ideas
