@@ -25,7 +25,7 @@ Actualmente APPagar se encuentra en fase de desarrollo, pero avanza con unas act
 - [ ] Internacionalización de la aplicación (Inglés y Español)
 - [ ] Posibles futuras ideas
 
-
+Un detalle más a fondo de las funcionalidades aquí.
 ***
 
 ###Preguntas frecuentes
